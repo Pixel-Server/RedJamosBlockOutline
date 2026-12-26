@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "blockoutline",
+  "version": "1.0.0",
+  "name": "Block Outline",
+  "description": "Customize the block outline: width, color, full or top only, see-through.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.blockoutline.BlockOutlineClient"] },
+  "mixins": ["blockoutline.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
